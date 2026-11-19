@@ -1,3 +1,12 @@
+> **Duplicate / archive notice**
+>
+> This repository is a duplicate copy of the LinkedIn Learning course materials and is retained here for learning-history purposes. The canonical fork to use going forward is
+> [python-for-data-science-and-machine-learning-essential-training-part-1-3006708](https://github.com/erajzafar037-source/python-for-data-science-and-machine-learning-essential-training-part-1-3006708).
+>
+> No course content has been deleted. This repository is an archive candidate and can be made read-only after this notice is in place.
+
+---
+
 # Python for Data Science and Machine Learning Essential Training
 This is the repository for the LinkedIn Learning course Python for Data Science and Machine Learning Essential Training. The full course is available from [LinkedIn Learning][lil-course-url].
 
